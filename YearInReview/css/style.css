@@ -1,0 +1,159 @@
+body {
+    --header-height: 4rem;
+    --jade-ink: #304C64;
+    --jade-sky: #A4CCD4;
+    --jade-teal: #26788E;
+    --jade-coral: #E2480C;
+    --jade-earth: #631B08;
+    --paper: #f5f7f5;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+
+}
+
+body > .header {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--header-height);
+    padding: 0 1%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+a {
+    color: #e6e6e6;
+}
+
+a:hover {
+    color: white;
+}
+
+img {
+    max-width: 100%;
+}
+
+.trailhead {
+    width: 25%;
+}
+
+#trailhead img {
+    transform: scale(.50);
+    transform-origin: center bottom;
+}
+
+.hero {
+    min-height: clamp(430px, 66vh, 760px);
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background-image: url(../images/herobg.jpg);
+    background-position: center 54%;
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+
+.lSide {
+    width: 33%;
+    position: relative;
+    left: auto;
+}
+
+.center {
+    width: 33%;
+    position: relative;
+}
+
+.rSide {
+    width: 33%;
+    justify-content: right;
+}
+
+.mainbody {
+    box-sizing: border-box;
+    width: 100%;
+    height: calc(100vh - var(--header-height));
+    height: calc(100dvh - var(--header-height));
+    margin-top: var(--header-height);
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* Forces vertical snapping to the nearest slide */
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+.section {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+  padding: 2rem clamp(1rem, 4vw, 4rem);
+  gap: 1rem;
+}
+
+.section img {
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.section-content {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-content > div {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+}
+
+.section-content iframe {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.section-content .tableauViz,
+.section-content .tableauPlaceholder iframe {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+}
+
+.spiritual {
+    background-color: var(--paper);
+}
+
+.physical {
+    background-color: var(--jade-sky);
+}
