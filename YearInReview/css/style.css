@@ -157,3 +157,11 @@ img {
 .physical {
     background-color: var(--jade-sky);
 }
+
+.section-content .tableau-link {
+    color: var(--jade-ink);
+}
+
+.section-content .tableau-link:hover {
+    color: var(--jade-teal);
+}
